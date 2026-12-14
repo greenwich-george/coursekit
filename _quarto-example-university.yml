@@ -1,0 +1,23 @@
+# Optional style "example-university" (an invented university): its colours,
+# logo and templates, in styles/example-university/. Switched on with
+#   quarto render --profile example-university
+# Overrides only what differs from the default, plain style in _quarto.yml.
+brand: styles/example-university/brand.yml
+project:
+  output-dir: _site-example-university
+format:
+  coursekit-revealjs:
+    logo: styles/example-university/emblem.png
+  coursekit-pdf:
+    include-in-header:          # added after the kit's common.tex (lists add up)
+      - styles/example-university/latex.tex
+  coursekit-beamer:
+    include-in-header:          # added after the kit's common-beamer.tex
+      - styles/example-university/beamer.tex
+    logo: styles/example-university/emblem.png
+    logooptions:
+      - height=0.7cm
+  coursekit-docx:
+    reference-doc: styles/example-university/reference.docx
+  coursekit-pptx:
+    reference-doc: styles/example-university/reference.pptx

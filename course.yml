@@ -1,0 +1,74 @@
+# The course's plan: written once, read everywhere. Replace this example with
+# your own module, its outcomes, and each day's sessions.
+#
+# Pages read single values from it while Quarto builds, for example
+#   {{< meta course.hand-in >}}
+# and scripts/plan.py writes its tables and lists (each session's blocks, the
+# day pages, the timetable, the charts) as _*.qmd files the pages include:
+#   python scripts/plan.py            write them; commit what it writes
+#   python scripts/plan.py check      exit 1 if a written file is out of date
+#   python scripts/plan.py new D1-B1  start a new session's documents from the plan
+#   python scripts/plan.py export     the plan as an Excel workbook (and import)
+# Times are "HH:MM", quoted. A session's blocks are 15 minutes each, in order
+# from its start; "blocks: 2" makes one block twice as long. Their numbers
+# (Q1, Q2...) and times are worked out, never typed. A session's ID gives its
+# kind: D1-L1 a lecture, D1-B1 a lab, D1-CS1 a case study, D1-IN an introduction.
+course:
+  code: COURSE
+  title: Your course
+  programme: Your programme
+  level: 7
+  credits: 15
+  when: "Term 1"
+  team: "Your name (coordinator)"
+  hand-in: "the assessment's deadline"
+  programme-outcomes:
+  - id: PLO1
+    text: a programme outcome this module supports
+  outcomes:
+  - id: MLO1
+    text: an outcome of the module, starting with what students can do
+  criteria:
+  - name: The assessment's one criterion
+    weight: 100
+    outcomes:
+    - MLO1
+  themes: []
+  documents:
+  - title: Reading list
+    page: reading.qmd
+    file: course-reading-list
+  days:
+  - day: 1
+    title: Start
+    folder: week1/day1-start
+    question: What the course is for
+    goal: say what the course is for, and work a first exercise
+    sessions:
+    - id: D1-L1
+      folder: d1-l1-welcome
+      title: Welcome
+      timetable: "Lecture: welcome"
+      start: "09:00"
+      end: "10:00"
+      summary: What the course is for, what you already know, and a first exercise.
+      achieve: Say what the course is for, and work a first exercise.
+      evidence: A first answer, checked with a neighbour.
+      outcomes:
+      - MLO1
+      prerequisite: None
+      risk: "Mixed backgrounds: the discussion block brings out what students already know"
+      teaching: Lecture
+      assessment: Formative (in-class exercise)
+      themes: []
+      blocks:
+      - learning: "Acquisition: engage"
+        do: Hear what the course is for
+        have: The week's plan
+      - learning: "Discussion: share"
+        do: Share what you already know
+        have: A list of questions for the week
+      - blocks: 2
+        learning: "Practice: apply"
+        do: Work the first exercise
+        have: A first answer, checked with a neighbour

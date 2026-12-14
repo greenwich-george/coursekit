@@ -1,0 +1,61 @@
+# Your course, as a Quarto website: every document is written once in
+# Markdown and built into the formats it lists (web, PDF and Word for notes;
+# HTML, Beamer and PowerPoint for slides).
+#   quarto render     every document, into _site/
+#   quarto preview    the website, rebuilt as you edit
+# The look comes from the kit (_extensions/coursekit/) and the brand
+# (_brand.yml). The build needs Quarto, and LaTeX for the PDF and Beamer.
+project:
+  type: website
+  output-dir: _site
+  # Every .qmd file is rendered, except the references' records; a file or
+  # folder whose name starts with _ or . is left out (drafts, for example).
+  render: ["**/*.qmd", "!references/"]
+
+website:
+  title: "Your course"
+  page-navigation: true       # previous and next, in the sidebar's order
+  bread-crumbs: true          # Week 1 > Day 1 > Lecture 1
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: reading.qmd
+        text: Reading list
+    right:
+      - href: downloads.qmd
+        text: Downloads
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - href: index.qmd
+        text: Home
+      # >>> sessions: written by scripts/plan.py from course.yml
+      - section: "Week 1"
+        contents:
+          - section: "Day 1: Start"
+            href: week1/day1-start/index.qmd
+            contents:
+              - href: week1/day1-start/d1-l1-welcome/notes.qmd
+                text: "Lecture 1: Welcome"
+      # <<< sessions
+      - href: reading.qmd
+        text: Reading list
+      - href: downloads.qmd
+        text: Downloads
+
+# Every page says what it is (categories: Overview, Document, Lab, Case
+# study or Lecture), and all but overviews list their downloads in their
+# front matter (other-links), in a margin box titled "Downloads".
+# scripts/check_pages.py checks both after a build.
+language:
+  other-links-title: "Downloads"
+
+metadata-files: [course.yml]     # the course's plan: pages quote it as {{< meta course.... >}}
+
+bibliography: references.bib    # written by scripts/references.py from references/: do not edit
+
+format:
+  coursekit-html:
+    format-links: false         # each page lists its own downloads (other-links)

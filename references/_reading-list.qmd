@@ -1,0 +1,5 @@
+<!-- Written by scripts/references.py: do not edit. -->
+
+| Source | Access | Cited in |
+|----------------------------|---------|-----------------|
+| [@laurillard2012]: [10.4324/9780203125083](https://doi.org/10.4324/9780203125083) | paywalled | 1 document |

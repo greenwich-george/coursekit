@@ -1,0 +1,42 @@
+# Style "example-university" (an invented university): the look of every
+# format, part 1 (website, HTML slides). The rest is in this folder:
+# reference.docx (Word), reference.pptx (PowerPoint), latex.tex (PDF),
+# beamer.tex (Beamer), logo.png and emblem.png.
+meta:
+  name: Example University
+logo:
+  images:
+    wordmark: logo.png
+    emblem: emblem.png
+  small: emblem
+  medium: wordmark
+color:
+  palette:
+    ink: "#212529"
+    navy: "#1F3A5F"
+    gold: "#C99700"
+    link-blue: "#1F5FA8"
+  foreground: ink
+  background: "#FFFFFF"
+  primary: navy
+  secondary: gold
+typography:
+  # Calibri, from the reader's own computer (Windows and Office have it), as
+  # in Word and PowerPoint: nothing is downloaded. LaTeX uses Carlito, which
+  # matches it letter for letter.
+  fonts:
+    - family: Calibri
+      source: system
+    - family: Consolas          # code, as Word and PowerPoint
+      source: system
+  base: Calibri
+  headings:
+    family: Calibri
+    weight: 700
+    color: navy
+  monospace: Consolas
+  monospace-inline:             # inline code in the text colour and size, on the
+    color: ink                  # web's light grey background, which marks it on screen
+    size: 1em
+  link:
+    color: link-blue

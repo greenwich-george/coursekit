@@ -1,0 +1,43 @@
+---
+title: "Welcome"
+subtitle: "Day 1, lecture 1"
+format:
+  coursekit-revealjs: default
+  coursekit-beamer:
+    output-file: course-d1-l1-welcome-slides
+  coursekit-pptx:
+    output-file: course-d1-l1-welcome-slides
+---
+
+## This session
+
+- **Q1 · Acquisition:** hear what the course is for
+- **Q2 · Discussion:** share what you already know
+- **Q3–Q4 · Practice:** work the first exercise
+
+Each block is 15 minutes; the notes give each in full.
+
+## What this lecture covers
+
+- Slides are a short summary of the notes
+- One slide per `##` heading
+
+## An equation
+
+$$
+P = \frac{1}{2} \rho A v^3
+$$
+
+On slides, equations and exercises carry no numbers: numbers belong to the
+notes.
+
+## Two columns
+
+:::: {.columns}
+::: {.column width="50%"}
+- Text on the left
+:::
+::: {.column width="50%"}
+- More on the right
+:::
+::::

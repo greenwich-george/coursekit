@@ -1,0 +1,11 @@
+# Every style, figures: matplotlib's settings for the figure scripts, so that
+# a figure's lettering matches the text (Calibri, or Carlito, its free twin).
+# scripts/figures.py applies this file when it makes the figures.
+font.family:      sans-serif
+font.sans-serif:  Calibri, Carlito, DejaVu Sans
+font.size:        10
+# maths in labels ($v$, m s$^{-1}$): matplotlib's own sans-serif maths font
+# (with Calibri, the PNG version loses superscript digits)
+mathtext.fontset: stixsans
+# fonts embedded as TrueType in the PDF version
+pdf.fonttype:     42

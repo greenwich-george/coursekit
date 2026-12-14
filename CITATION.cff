@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use coursekit, please cite it as below."
+title: "coursekit: course materials written once in Markdown, built by Quarto into six consistent formats"
+type: software
+authors:
+  - name: "greenwich-george"
+    website: "https://github.com/greenwich-george"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/greenwich-george/coursekit"
+url: "https://greenwich-george.github.io/coursekit-sample/"
+date-released: 2026-12-14

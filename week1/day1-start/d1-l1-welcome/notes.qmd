@@ -1,0 +1,86 @@
+---
+title: "Welcome"
+subtitle: "Day 1, lecture 1: notes"
+categories: [Lecture]
+number-sections: true
+other-links:
+  - text: "PDF"
+    href: course-d1-l1-welcome-notes.pdf
+    icon: file-earmark-pdf
+  - text: "Word"
+    href: course-d1-l1-welcome-notes.docx
+    icon: file-earmark-word
+  - text: "Slides"
+    href: slides.html
+    icon: easel
+  - text: "Slides: PDF"
+    href: course-d1-l1-welcome-slides.pdf
+    icon: file-earmark-pdf
+  - text: "Slides: PowerPoint"
+    href: course-d1-l1-welcome-slides.pptx
+    icon: file-earmark-ppt
+format:
+  coursekit-html: default
+  coursekit-pdf:
+    output-file: course-d1-l1-welcome-notes
+  coursekit-docx:
+    output-file: course-d1-l1-welcome-notes
+---
+
+The session's blocks of 15 minutes, each with one main learning type (the
+ABC learning design), come from the course's plan, `course.yml`:
+`scripts/plan.py` writes them into `_blocks.qmd`, which this page includes.
+
+{{< include _blocks.qmd >}}
+
+A marker like the one below opens each block in the notes, with its number,
+learning type, time and task, as the plan gives them; `scripts/check_blocks.py`
+checks that they still match it.
+
+::: {.block custom-style="Block marker"}
+**Q1 · Acquisition: engage · 09:00** · Hear what the course is for
+:::
+
+# What this lecture covers
+
+Write the notes here, in Markdown. They come out as a web page, a PDF and a
+Word document, with the same numbers everywhere.
+
+::: {.block custom-style="Block marker"}
+**Q2 · Discussion: share · 09:15** · Share what you already know
+:::
+
+# An equation
+
+A numbered equation, and a reference to it:
+
+$$
+P = \frac{1}{2} \rho A v^3
+$$ {#eq-power}
+
+@eq-power gives the power in the wind.
+
+::: {.block custom-style="Block marker"}
+**Q3–Q4 · Practice: apply · 09:30–10:00** · Work the first exercise
+:::
+
+# An exercise
+
+::: {#exr-first}
+## A first exercise
+
+Use @eq-power to find the power when the wind speed doubles.
+:::
+
+::: {.solution}
+The power grows eightfold, since $2^3 = 8$.
+:::
+
+# Reading
+
+Six types of learning are described by @laurillard2012.
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

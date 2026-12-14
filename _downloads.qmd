@@ -1,0 +1,7 @@
+<!-- Written by scripts/plan.py from course.yml: do not edit. -->
+
+| Document | Web | PDF | Word | PowerPoint |
+|---|---|---|---|---|
+| Reading list | [web](reading.qmd){aria-label="Reading list, web"} | [PDF](course-reading-list.pdf){aria-label="Reading list, PDF"} | [Word](course-reading-list.docx){aria-label="Reading list, Word"} | |
+| D1-L1 Welcome | [web](week1/day1-start/d1-l1-welcome/notes.qmd){aria-label="D1-L1 notes, web"} | [PDF](week1/day1-start/d1-l1-welcome/course-d1-l1-welcome-notes.pdf){aria-label="D1-L1 notes, PDF"} | [Word](week1/day1-start/d1-l1-welcome/course-d1-l1-welcome-notes.docx){aria-label="D1-L1 notes, Word"} | |
+| D1-L1 slides | [web](week1/day1-start/d1-l1-welcome/slides.qmd){aria-label="D1-L1 slides, web"} | [PDF](week1/day1-start/d1-l1-welcome/course-d1-l1-welcome-slides.pdf){aria-label="D1-L1 slides, PDF"} | | [PowerPoint](week1/day1-start/d1-l1-welcome/course-d1-l1-welcome-slides.pptx){aria-label="D1-L1 slides, PowerPoint"} |
