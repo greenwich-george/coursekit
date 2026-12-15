@@ -1,16 +1,18 @@
 # Getting started with your course
 
 This course is written in Markdown and built with [Quarto](https://quarto.org)
-and the coursekit extension, which it carries in `_extensions/coursekit/`. Each
-document becomes a web page, a PDF and a Word file, and each lecture's slides
+and the coursekit extension, which it carries in `_extensions/`: in
+`_extensions/coursekit/`, or in `_extensions/greenwich-george/coursekit/` if
+the course was made with `quarto use template`, which files an extension
+under its owner's name. Each document becomes a web page, a PDF and a Word file, and each lecture's slides
 become HTML slides, a PDF and a PowerPoint file, all from the same source. The
 writing guide, `docs/writing-guide.md` in coursekit, explains every part in
 detail. This page gets you going.
 
 ## Building it
 
-You need Quarto, and TinyTeX for the PDF and Beamer files
-(`quarto install tinytex`). Then, in this folder:
+You need Quarto 1.11 or later (the version this kit was tested with), and
+TinyTeX for the PDF and Beamer files (`quarto install tinytex`). Then, in this folder:
 
 ```bash
 $ quarto render
@@ -20,6 +22,17 @@ The website and every document are written to `_site/`. While you write,
 `quarto preview` shows the website and rebuilds a page each time you save it;
 stop it before a full `quarto render`, which it would otherwise get in the way
 of.
+
+If the course was made with `quarto use template`, it has no `.gitignore`
+and no `.github/` workflow: that route leaves out files whose names start with
+a dot. Copies are kept in `scripts/repo/`; put them back with
+
+```bash
+$ cp scripts/repo/gitignore .gitignore
+$ mkdir -p .github/workflows && cp scripts/repo/publish.yml .github/workflows/
+```
+
+and `python scripts/plan.py check` reminds you if you haven't.
 
 ## Making it your own
 
@@ -46,9 +59,9 @@ one cited source. Replace them in this order, building as you go:
    `python scripts/references.py bib`.
 5. If your copy came with coursekit's own README, LICENSE, CHANGELOG,
    ROADMAP, CONTRIBUTING or CITATION.cff, replace them with your course's own
-   (or delete them): they describe coursekit, not your course. Keep
-   `_extensions/coursekit/LICENSE`: the kit's licence asks that its notice
-   stay with the kit, wherever it is copied.
+   (or delete them): they describe coursekit, not your course. Keep the
+   `LICENSE` in the kit's own folder in `_extensions/`: the kit's licence asks
+   that its notice stay with the kit, wherever it is copied.
 6. Rename the day folder if you like (`week1/day1-start/`): change the day's
    `folder` in `course.yml`, move the sessions' folders into the new one, run
    `plan.py`, and delete the old folder. `plan.py check` points out an old day

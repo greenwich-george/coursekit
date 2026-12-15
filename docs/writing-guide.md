@@ -43,6 +43,30 @@ A new course starts from coursekit's starter course, a complete small course
 with its own copy of the kit: coursekit's README says how to make your copy,
 and the copy's `getting-started.md` gives the first steps.
 
+## Who does what
+
+A course usually has three kinds of work, which may be one person or several.
+Each needs only part of this guide.
+
+- A lecturer writes and revises sessions: a session's `.qmd` files, its code
+  in `materials/` and its figures. "Writing a document", "Writing slides" and
+  "Checking a course" cover that work, and `plan.py new` starts a new session.
+- A module lead owns the plan, `course.yml`: outcomes, days, sessions,
+  assessment and timings. They add sources to `references/`, decide when the
+  course is ready (`plan.py check --release`), and publish it, as "Planning the
+  course", "Sources and their copies" and "Publishing your course" describe.
+- A maintainer keeps the tools working: the kit in `_extensions/`, the Python
+  requirements and the workflow. To update to a newer coursekit, they copy the
+  new kit's folder over the old one, build, and run the checks, with
+  coursekit's README and CHANGELOG as their guide.
+
+A course is handed over in two ways. The review and handover pack, on the
+downloads page, is the teaching handover: every document as Word, PowerPoint
+and PDF, to read and teach from. Its files are exports, and a change made in
+them doesn't reach the course. The course's repository, at a tagged release, is
+the maintenance handover: the sources, the plan, the kit and the instructions
+to build and check it. Change the course there.
+
 ## Planning the course
 
 Most authors start by planning the week: the outcomes, the days, the
@@ -109,7 +133,10 @@ course has a workbook, the check makes sure it still matches the plan; run
 `course.yml` has one key, `course`, holding the module's details and its
 days. The fields a session needs depend on what the course shows: the first
 group below is used by every course, the second only by a course with a
-module design page, as the sample has.
+module design page, as the sample has. `plan.py check` checks the fields before anything
+else: it names each required field that is missing and each value of the wrong
+kind, with where it is (`days, entry 3 (day 3), session D3-L1: missing 'end'`).
+Fields not in the table are free to add; the Excel workbook keeps them too.
 
 | Field | What it holds |
 |---|---|
@@ -119,6 +146,7 @@ module design page, as the sample has.
 | `documents` | The module's own documents (handbook, guide, reading list), each a `title`, its `page`, and its download's `file` name, in the order the downloads page lists them. |
 | `days` | Each day: its number (`day`), `title`, `folder`, `question` (its subtitle), `goal` (what students can do by its end) and its `sessions`. |
 | `id`, `folder`, `title` | A session's ID (it gives the kind: `D1-L1` a lecture, `D1-B1` a lab, `D1-CS1` a case study, `D1-IN` an introduction), its folder in the day's folder, and its title. |
+| `short` | Optional. A short title for the sidebar and the breadcrumbs, such as `Root finding` for "Root finding: bisection and Newton's method": a long title crowds them on a phone. The page's heading, the day page and the timetable keep the full title. |
 | `start`, `end` | Its times, `"HH:MM"`, in quotes. |
 | `timetable` | Its short label in the timetable, such as `"Lecture: bisection and Newton's method"`. |
 | `summary`, `achieve`, `evidence` | One line on what it covers, what students can do by its end, and what they leave with. |
@@ -132,10 +160,12 @@ module design page, as the sample has.
 
 ## Writing a document
 
-Headings start with `#`. In notes they are numbered; on slides, `#` makes a
-section slide and `##` a slide. Ordinary Markdown does the rest: paragraphs,
-*italic*, **bold**, `inline code`, links, and bulleted, numbered and nested
-lists.
+Headings start with `#`, on every page, overview pages included. In notes
+they are numbered; on the web they sit one level below the page's title (the
+kit shifts them, so a section is never as large as the title), as they do in
+the PDF and Word. On slides, `#` makes a section slide and `##` a slide.
+Ordinary Markdown does the rest: paragraphs, *italic*, **bold**, `inline
+code`, links, and bulleted, numbered and nested lists.
 
 ### Maths
 
@@ -360,13 +390,15 @@ Text, a list, or an image.
 
 ## Pages and their downloads
 
-Every page says what it is in its header, and the website shows it as a
-label under the title. An *Overview* (the home page, a week, a day, the
-downloads page) is for finding your way, and exists only on the web. A
+Every page says what it is in its header (`categories`), which the checks
+use; the website doesn't show it, since a page's Downloads box shows which
+pages have files. An *Overview* (the home page, a week, a day, the downloads
+page) is for finding your way, and exists only on the web. A
 *Document*, *Lab* or *Case study* has numbered sections and a Downloads box
 in its margin, listing its PDF and Word files, and the course's code if it
 uses any. A *Lecture* also lists its slides there, as web slides, PDF and
-PowerPoint. `plan.py new` writes these headers for you; to see one by hand,
+PowerPoint. A phone shows no margin, so there the downloads page, in the
+sidebar, is the way to every file. `plan.py new` writes these headers for you; to see one by hand,
 look at any of the sample's pages. After a build, `scripts/check_pages.py`
 checks every page against its type and every download link.
 

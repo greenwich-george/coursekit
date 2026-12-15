@@ -7,8 +7,6 @@ issues.
 
 - Boxes (callouts) differ between formats: narrow in Word, and absent in
   PowerPoint. A consistent design is still to be chosen.
-- `quarto use template` leaves out `.gitignore`, the `.github/` workflow, the
-  README and the LICENSE; GitHub's *Use this template* button keeps them.
 - Python that runs in the browser (through quarto-live) works in the sample
   course, checked in Chrome; other browsers, and screen readers, are untested.
 - The PDFs are not tagged for screen readers; the web page and the Word file

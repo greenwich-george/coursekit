@@ -1,6 +1,6 @@
 # The course's brand: the colours and fonts of the website and HTML slides.
 # Change the colours to your own; the Word, PowerPoint and LaTeX look come
-# from the kit (_extensions/coursekit/), or from a style (see the coursekit
+# from the kit (in _extensions/), or from a style (see the coursekit
 # repository's styles/README.md).
 meta:
   name: Plain

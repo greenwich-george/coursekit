@@ -13,7 +13,7 @@ By the end of the day, you can say what the course is for, and work a first exer
 
 Each session below is planned in blocks of 15 minutes: what you do in each, its learning type and how you engage (after the colon), and what you will have at the end of it.
 
-## Lecture 1: Welcome
+# Lecture 1: Welcome
 
 **09:00–10:00** · [Notes](d1-l1-welcome/notes.qmd) · [Slides](d1-l1-welcome/slides.qmd)
 

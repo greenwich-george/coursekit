@@ -8,11 +8,12 @@ format: coursekit-html
 Welcome. This page is the course's home: say what the course is, when it
 runs, and where to start.
 
-**Every page says what it is,** in a label under its title. An *Overview*,
-like this one, helps you find your way and is web only. A *Document* (or a
-*Lab* or *Case study*) also has its **Downloads** in the margin: a PDF and a
-Word file. A *Lecture* adds its slides, as web slides, a PDF and PowerPoint.
-The [downloads page](downloads.qmd) lists every file in one place.
+Pages that have files to download list them under **Downloads** in the
+right margin: a document (or a lab or case study) its PDF and Word file, and a
+lecture its slides too, as web slides, a PDF and PowerPoint. An overview page,
+like this one, helps you find your way and is web only.
+The [downloads page](downloads.qmd) lists every file in one place: on a phone,
+which shows no margin, that is where to find them.
 
 Start with [day 1, lecture 1](week1/day1-start/d1-l1-welcome/notes.qmd). The
 [reading list](reading.qmd) has every source the course cites.

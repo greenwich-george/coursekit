@@ -131,9 +131,9 @@ The last column names the decision behind each difference. Decisions are short r
 
 | Element | The difference | Why accepted | Decision |
 |---|---|---|---|
-| Interface | Each medium keeps its own aids: the website's navigation bar, contents list, search and "Other formats" links; the HTML slides' menu button and progress bar. The PDF, Word, Beamer and PowerPoint have none. | Useful features are not removed for a uniform look | DEC-0026, DEC-0044 |
+| Interface | Each medium keeps its own aids: the website's sidebar, contents list, search and "Other formats" links; the HTML slides' menu button and progress bar. The PDF, Word, Beamer and PowerPoint have none. | Useful features are not removed for a uniform look | DEC-0026, DEC-0044 |
 | Slide titles | A little more space under them in Beamer and PowerPoint than on the HTML slides | Minor | DEC-0026 |
-| Headings | Word and the PDF use the same sizes (20, 16, 14 pt) and the web page's are close; the PDF leaves a little more space around them | Minor | DEC-0026, DEC-0050 |
+| Headings | Word and the PDF use the same sizes (18, 16, 14 pt, under a 22 pt title), in the web page's proportions; the PDF leaves a little more space around them | Minor | DEC-0026, DEC-0050, DEC-0073 |
 | Subtitle (university style) | Navy in Word and the PDF, ink on the web | Minor | DEC-0026 |
 | Links | Underlined on the web page and in PowerPoint, not elsewhere | The underline helps readers on screen; PowerPoint always underlines | DEC-0042, DEC-0044 |
 | Inline code | A light grey background on the web page only | It marks code on screen | DEC-0040, DEC-0044 |

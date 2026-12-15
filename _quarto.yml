@@ -3,7 +3,7 @@
 # HTML, Beamer and PowerPoint for slides).
 #   quarto render     every document, into _site/
 #   quarto preview    the website, rebuilt as you edit
-# The look comes from the kit (_extensions/coursekit/) and the brand
+# The look comes from the kit (in _extensions/) and the brand
 # (_brand.yml). The build needs Quarto, and LaTeX for the PDF and Beamer.
 project:
   type: website
@@ -16,18 +16,12 @@ website:
   title: "Your course"
   page-navigation: true       # previous and next, in the sidebar's order
   bread-crumbs: true          # Week 1 > Day 1 > Lecture 1
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - href: reading.qmd
-        text: Reading list
-    right:
-      - href: downloads.qmd
-        text: Downloads
+  # The course is read like a book, with no top bar: the sidebar is its table of
+  # contents, with the course's title (a link to the home page) and the search at
+  # its top; on a phone it folds into one row with the breadcrumbs.
   sidebar:
     style: docked
-    search: true
+    search: true              # the course's only search: there is no top bar
     contents:
       - href: index.qmd
         text: Home

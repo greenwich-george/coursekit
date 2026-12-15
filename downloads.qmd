@@ -7,8 +7,9 @@ format: coursekit-html
 
 Every document of the course is built from one source as a web page, a
 **PDF** and a **Word** file, and every lecture's slides as web slides, a
-**PDF** and **PowerPoint**. Each page has its own downloads in its margin;
-this page has them all, for printing, reading offline, reviewing the module,
+**PDF** and **PowerPoint**. Each page has its own downloads in its margin (on
+a wide screen; a phone shows no margin, so use this page there); this page has
+them all, for printing, reading offline, reviewing the module,
 or taking it over.
 
 {{< include _downloads.qmd >}}

@@ -1,6 +1,6 @@
 <!-- Written by scripts/plan.py from course.yml: do not edit. -->
 
-## The whole course as one pack
+# The whole course as one pack
 
 [Download the pack](downloads/course-review-and-handover-pack.zip): every document as Word,
 PowerPoint and PDF, in folders that follow the course, with the module's own
